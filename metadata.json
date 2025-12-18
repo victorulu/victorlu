@@ -1,0 +1,5 @@
+{
+  "name": "OmniClip Studio",
+  "description": "A professional-grade multi-track video editing dashboard capable of handling 8 simultaneous video streams with independent trimming and export capabilities.",
+  "requestFramePermissions": []
+}
